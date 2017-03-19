@@ -58,3 +58,14 @@ _**MariaDB в данный момент не поддерживается!**_
 - Запустите следующий SQL запрос через любой MySQL клиент (например, **phpMyAdmin**), изменив предварительно _username_ на имя пользователя, _ip_ - на IP-адрес сервера, а _database_ - на имя БД SourceBans:
 
 > GRANT ALL ON database.* TO 'username'@'ip';
+
+### У меня вылезает ошибка о ненайденном драйвере "mysql"
+Необходимо установить библиотеки на Вашу ОС, после чего перезагрузить сервер.
+```
+32-bit Debian or Ubuntu: apt-get install zlib1g
+64-bit Debian or Ubuntu: apt-get install lib32z1
+32/64-bit Fedora: yum install zlib.i686
+32/64-bit Mandriva: urpmi zlib1
+32-bit SUSE: zypper install libz1
+64-bit SUSE: zypper install libz1-32bit
+```
