@@ -26,7 +26,7 @@
 - [servitudes](http://hlmod.ru/members/17464/) - 500 руб.
 
 ### Как оказать помощь?
-Перевести средства на один из кошельков, указанных ниже, и отписаться в ЛС Крузе ([ВК](https://vk.com/crazyhackgut), [Steam](http://steamcommunity.com/profiles/76561198071596952/), [E-Mail](mailto:webmaster@kruzefag.ru)).
+Перевести средства на один из кошельков, указанных ниже, и отписаться в ЛС Крузе ([ВК](https://vk.com/crazyhackgut), [Steam](http://steamcommunity.com/profiles/76561198071596952/), [E-Mail](mailto:admin@kruzya.me)).
 
 - **QIWI**: +7 (912) 871-62-29
 - **WebMoney**: R269044983991
