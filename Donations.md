@@ -3,16 +3,16 @@
 
 **Обратите внимание!** Этот список не является ТОПом донатеров.
 
-- [Rabb1t](http://hlmod.ru/members/rabb1t.80450/) - 807.92 руб.
+- [Rabb1t](http://hlmod.ru/members/80450/) - 807.92 руб.
 - [DemonEkb](http://forum.myarena.ru/index.php?/user/19877-demonekb/) - 1300 руб.
-- [CAH4E3](http://hlmod.ru/members/cah4e3.81323/) - 150 руб.
-- [Samoletik1337](http://hlmod.ru/members/samoletik1337.84417/) - 150 руб.
+- [CAH4E3](http://hlmod.ru/members/81323/) - 350 руб.
+- [Samoletik1337](http://hlmod.ru/members/84417/) - 150 руб.
 - [Vladimir Serebrennikov](https://vk.com/strongprod) - 100 руб.
-- [-=Batista=-](http://hlmod.ru/members/batista.25204/) - 500 руб.
+- [-=Batista=-](http://hlmod.ru/members/25204/) - 500 руб.
 - [EASY.BASS!](https://vk.com/easy.bass) - 115 руб.
 - [Hiroyuky](https://t.me/hiroyuky) - 100 руб.
-- [September](http://hlmod.ru/members/september.29673/) - 100 руб.
-- [kvch1337](http://hlmod.ru/members/tanatos.81379/) - 286,16 руб.
+- [September](http://hlmod.ru/members/29673/) - 100 руб.
+- [kvch1337](http://hlmod.ru/members/81379/) - 286,16 руб.
 - [Инженер](https://vk.com/sharaga_ad) - 100 руб.
 - [DarkLegend](https://vk.com/darklegendadm) - 100 руб.
 - [MizzZer](https://vk.com/donat_cs) - 100 руб.
@@ -32,3 +32,6 @@
 - **WebMoney**: R269044983991
 - **Яндекс.Деньги**: 4100 1314 4930 094
 - **Visa/MasterCard**: Только в ЛС.
+
+### Обратите внимание!
+Авторы проекта никогда не станут вам писать в ЛС свои реквизиты с предложением помочь развитию проекта. Если это внезапно и произойдёт - вместо реквизитов всегда гарантированно будет приходить ссылка на эту страницу!
