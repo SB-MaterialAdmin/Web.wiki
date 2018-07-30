@@ -10,7 +10,7 @@
 - [Vladimir Serebrennikov](https://vk.com/strongprod) - 100 руб.
 - [-=Batista=-](http://hlmod.ru/members/25204/) - 500 руб.
 - [EASY.BASS!](https://vk.com/easy.bass) - 115 руб.
-- [Hiroyuky](https://t.me/hiroyuky) - 100 руб.
+- [Hiroyuky](https://t.me/hiroyuky) - 300 руб.
 - [September](http://hlmod.ru/members/29673/) - 100 руб.
 - [kvch1337](http://hlmod.ru/members/81379/) - 286,16 руб.
 - [Инженер](https://vk.com/sharaga_ad) - 100 руб.
